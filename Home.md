@@ -8,6 +8,6 @@ It works well on Linux (kernel > 3.0) and [qemu-KVM](http://wiki.qemu.org/KVM) w
 
 For using BitWatts, you will have to use some modules of PowerAPI, please refer to their documentation.
 
-All the informations about the BitWatts extension are available here.
+All the informations about the BitWatts' extension are available here.
 
 If you have any questions, please contact us.
