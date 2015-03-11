@@ -18,4 +18,4 @@ Once the VM is started, launch the BitWatts' CLI with the PID as a target option
 
 ### Inside the VM
 First, configure correctly the VirtioModule by editing the configuration file (see the corresponding section in the Wiki).
-Then, you can use normally the CLI with the VirtioModule.
+Then, you can use the CLI with the VirtioModule.
