@@ -6,7 +6,7 @@ The CLI is available [here](https://github.com/Spirals-Team/bitwatts/releases/do
 
 ### First steps
 * Unzip the archive, add the required configuration in ```./conf``` folder
-* Use the cli ```./bin/bitwatts-cli``` to display the help
+* Use the cli ```./bin/bitwatts``` to display the help
 * Don't forget to configure correctly the modules
 
 ### On the host
