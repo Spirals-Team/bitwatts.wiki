@@ -8,4 +8,4 @@ For space reason, we selected the last five highest frequencies.
 
 To redraw the chart:
 * Edit the `scripts/figure6/formulae.inc` file with your formulae.
-* Launch the command `gnuplot figure6.gp`
+* Launch the command `gnuplot scripts/figure6/figure6.gp`
