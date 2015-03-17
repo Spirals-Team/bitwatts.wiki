@@ -1,5 +1,6 @@
-We used [PARSEC benchmarks](http://parsec.cs.princeton.edu/overview.htm) under version 2.1 (compatibility and maintenance reasons).
-Before launching the experiments, be sure that the benchmarks used are compiled and executable.
+\[[download](https://github.com/Spirals-Team/bitwatts/releases/download/1.0/bitwatts-eurosys-2015-1.0.tgz)\]
+
+Before to launch the experiments, be sure that the benchmarks used in the experiments are compiled.
 
 ### How to launch an experiment?
 * Unzip the archive

@@ -7,5 +7,5 @@ BitWatts' architecture is thus the same as PowerAPI. For more details, please ch
 We developed this solution to build software-defined power meters for virtualized environments.
 It works well on Linux (kernel > 3.0).
 For virtualized environments, it works with [qemu-KVM](http://wiki.qemu.org/KVM).
-[VirtioSerial](http://fedoraproject.org/wiki/Features/VirtioSerial) is used for establishing the connexion between host and VMs.
+[VirtioSerial](http://fedoraproject.org/wiki/Features/VirtioSerial) is used to establish the connexion between host and VMs.
 [JeroMQ](https://github.com/zeromq/jeromq) is used for distributed scenarios.
