@@ -15,4 +15,4 @@ All the required informations to use it are available [here](https://github.com/
 The experiments are described below:
 * How power models are affected by frequencies? [*Figure 6*](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-6)
 * How accurate is our software power meter? [*Figure 8/9*](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-8-and-9)
-* Can we achieve accurate processes power estimations with our solution? [*Figure 10*](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-10)
+* Can we achieve accurate processes power estimations? [*Figure 10*](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-10)
