@@ -3,5 +3,5 @@ You can [download](https://github.com/Spirals-Team/bitwatts/releases/download/1.
 ### How to use?
 
 * Unzip the archive, add the required configuration in ```./conf``` folder
-* Use the cli ```./bin/bitwatts``` to display the help
+* Use the cli ```./bin/bitwatts``` to display the help (some modules require the sudo access)
 * Do not forget to configure correctly the modules
