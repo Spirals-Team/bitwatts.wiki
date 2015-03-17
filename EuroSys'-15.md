@@ -1,5 +1,5 @@
 The code of BitWatts that we used for the EuroSys conference is available [here](https://github.com/Spirals-Team/bitwatts/tree/eurosys-2015).
-The purpose of this page is to explain how to redo the experiments, how to process data and how to create charts.
+The purpose of this page is to explain how to launch the experiments, how to process data and how to create charts.
 
 If you have any questions, please, contact us.
 
