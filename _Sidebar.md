@@ -2,3 +2,6 @@
 * [BitWatts' core](https://github.com/Spirals-Team/bitwatts/wiki/BitWatts'-core)
 * [BitWatts' CLI](https://github.com/Spirals-Team/bitwatts/wiki/BitWatts'-cli)
 * [EuroSys' 15](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15)
+* [EuroSys' 15 - Figure 6](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-6)
+* [EuroSys' 15 - Figure 8 and 9](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-8-and-9)
+* [EuroSys' 15 - Figure 10](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-Figure-10)
