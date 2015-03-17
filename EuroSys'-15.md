@@ -7,7 +7,7 @@ Two Intel processors are used for this article:
 * [Intel Xeon W3520](http://ark.intel.com/fr/products/39718/Intel-Xeon-Processor-W3520-8M-Cache-2_66-GHz-4_80-GTs-Intel-QPI); max. frequency: 2.66GHz; SpeedStep, HyperThreading, TurboBoost enabled
 * [Intel i3 2120](http://ark.intel.com/fr/products/53426/Intel-Core-i3-2120-Processor-3M-Cache-3_30-GHz); max. frequency: 3.30 GHz; SpeedStep, HyperThreading enabled
 
-For more details about our configuration, please check our article.
+For more details about our configuration, please, check our article.
 
 A CLI has been used to launch the experiments for the figures 8/9 and 10 \[[download](https://github.com/Spirals-Team/bitwatts/releases/download/1.0/bitwatts-eurosys-2015-1.0.tgz)\].
 All the required informations to use it are available [here](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-cli).
