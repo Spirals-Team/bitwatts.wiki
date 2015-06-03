@@ -9,7 +9,7 @@ Two Intel processors are used for this article:
 
 For more details about our configuration, please, check our article.
 
-A CLI has been used to launch the experiments for the figures 8/9 and 10 \[[download](https://github.com/Spirals-Team/bitwatts/releases/download/1.0/bitwatts-eurosys-2015-1.0.tgz)\].
+A CLI has been used to launch the experiments for the figures 8/9 and 10 \[[download](https://github.com/Spirals-Team/bitwatts/releases/download/1.1/bitwatts-eurosys-2015-1.1.tgz)\].
 All the required informations to use it are available [here](https://github.com/Spirals-Team/bitwatts/wiki/EuroSys'-15-cli).
 
 The experiments are described below:
