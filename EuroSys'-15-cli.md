@@ -1,4 +1,4 @@
-\[[download](https://github.com/Spirals-Team/bitwatts/releases/download/1.0/bitwatts-eurosys-2015-1.0.tgz)\]
+\[[download](https://github.com/Spirals-Team/bitwatts/releases/download/1.1/bitwatts-eurosys-2015-1.1.tgz)\]
 
 Before to launch the experiments, be sure that the benchmarks used in the experiments are compiled.
 
